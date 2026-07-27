@@ -1,10 +1,10 @@
-#Mortgage Calculator
+# Mortgage Calculator
 
 A simple and responsive mortgage calculator built with React and Vite. This application allows users to enter the amount they wish to borrow, the interest rate, and the loan term to calculate the estimated total repayment amount and monthly mortgage payments.
 
 The application also provides a year-by-year breakdown of the amount paid over the duration of the mortgage and allows users to download their calculation results as a PDF.
 
-##Features
+## Features
 Calculate mortgage repayments based on:
 - Total amount borrowed
 - Interest rate
@@ -17,7 +17,7 @@ Display the estimated:
 -Input validation to ensure values are positive
 -Responsive user interface
 
-##Built With
+## Built With
 - React
 - Vite
 - JavaScript
