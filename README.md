@@ -24,7 +24,8 @@ Display the estimated:
 - Tailwind CSS
 - React Icons – Interface icons
 - jsPDF – PDF generation
-<img width="697" height="517" alt="mortgage calculator 4" src="https://github.com/user-attachments/assets/7200a08c-16c8-46db-bb54-4fce79c90116" />
-<img width="718" height="548" alt="mortgage calculator 3" src="https://github.com/user-attachments/assets/d0b029d1-9c34-4547-a7fd-5b3c8b64f684" />
 <img width="909" height="544" alt="mortgage calculator 2" src="https://github.com/user-attachments/assets/c44b1112-547a-4a0d-bc01-4b45e9e1508c" />
 <img width="951" height="447" alt="mortgage calculator 1" src="https://github.com/user-attachments/assets/02fa2b8b-fce2-47da-99cf-5511155e5c19" />
+<img width="697" height="517" alt="mortgage calculator 4" src="https://github.com/user-attachments/assets/7200a08c-16c8-46db-bb54-4fce79c90116" />
+<img width="718" height="548" alt="mortgage calculator 3" src="https://github.com/user-attachments/assets/d0b029d1-9c34-4547-a7fd-5b3c8b64f684" />
+
